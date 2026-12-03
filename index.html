@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Purchasing Behaviour Analysis | CPBA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cpba-nav no-print" id="topNavbar">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <button type="button" class="nav-toggle" id="sidebarToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false" hidden>
+          <span></span><span></span><span></span>
+        </button>
+        <a href="#/home" class="brand" id="brandLink">
+          <span class="brand-mark" aria-hidden="true">CPBA</span>
+          <span class="brand-text">Customer Purchasing Behaviour Analysis</span>
+        </a>
+      </div>
+
+      <button type="button" class="nav-toggle" id="topNavToggleBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-collapse" id="topNavCollapse">
+        <nav class="nav-links" id="topNavLinks" aria-label="Primary navigation"></nav>
+        <div class="nav-user" id="topNavUser"></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell" id="appShell">
+    <aside class="admin-sidebar no-print" id="adminSidebar" aria-label="Administrator navigation" hidden>
+      <div class="sidebar-header">
+        <div class="sidebar-title">CPBA Admin</div>
+        <div class="sidebar-subtitle">Management &amp; Analytics</div>
+      </div>
+      <nav class="sidebar-nav" id="adminSidebarNav"></nav>
+    </aside>
+
+    <div class="sidebar-backdrop no-print" id="sidebarBackdrop" hidden></div>
+
+    <main class="main-content" id="mainContent">
+      <div class="container py-4">
+        <div id="flashContainer" aria-live="polite"></div>
+        <div id="appView"></div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="cpba-footer no-print">
+    <div class="container">
+      <small>Customer Purchasing Behaviour Analysis &middot; BCA Project 2024&ndash;2027</small>
+    </div>
+  </footer>
+
+  <!-- Accessible Confirmation Modal -->
+  <div class="modal-backdrop no-print" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title" id="confirmModalTitle">Confirm action</h2>
+        <button type="button" class="btn-close-icon" id="confirmModalClose" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="confirmModalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" id="confirmCancelBtn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmOkBtn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/validation.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
